@@ -1,0 +1,13 @@
+string firstName; 
+firstName = "Bob";
+Console.WriteLine(firstName);
+firstName = "Liem";
+Console.WriteLine(firstName);
+firstName = "Isabella";
+Console.WriteLine(firstName);
+firstName = "Yasim";
+Console.WriteLine(firstName);
+// string firstName;
+// "Bob" = firstName;
+// int firstName; 
+// firstName = "Bob";
